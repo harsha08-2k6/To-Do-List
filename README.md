@@ -1,16 +1,54 @@
-# React + Vite
+# 📝 To-Do List App — MVP (React JS)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📌 Overview
+The **To-Do List App (MVP)** is a simple, lightweight web application built to help users manage daily tasks efficiently. The project focuses on **core functionality only**, avoiding unnecessary complexity while ensuring smooth performance and a clean user experience.
 
-Currently, two official plugins are available:
+This project was developed as a **React JS web application** and deployed as a fully functional webpage.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## ✨ Features
+- ➕ Add new tasks  
+- ✏️ Edit existing tasks  
+- 🗑️ Delete tasks  
+- ✅ Mark tasks as completed  
+- 🗂️ Filter tasks:
+  - All  
+  - Active  
+  - Completed  
+- ⌨️ Add tasks using the **Enter key**
+- 🌙 Dark Mode with persistent theme
+- 🕒 Tasks ordered by **date & time (created order)**
+- 💾 Data persistence using **localStorage**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
+- **React JS**
+- **JavaScript (ES6+)**
+- **HTML5**
+- **CSS3**
+- **Browser localStorage**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## ⚙️ Implementation Details
+- Built using **React functional components**
+- State managed with `useState`
+- Side effects handled using `useEffect`
+- Tasks are stored and retrieved from **localStorage** to maintain data across sessions
+- Dark mode preference is saved and auto-applied on reload
+- Tasks are displayed in **chronological order** based on creation date and time
+
+---
+
+## 📂 Future Enhancements
+- Drag & drop task reordering  
+- Task priority levels  
+- Due dates & reminders  
+- Backend integration  
+
+---
+
+## 📄 License
+This project is open-source and available for learning and personal use.
